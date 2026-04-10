@@ -1,0 +1,11 @@
+marker-pdf
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+sentence-transformers
+chromadb
+langgraph
+python-dotenv
+beautifulsoup4
+pandas
